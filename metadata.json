@@ -1,0 +1,6 @@
+{
+  "name": "Virgin Energy",
+  "description": "Premium, fully responsive corporate website for Virgin Energy, specializing in solar EPC services, high-efficiency solar products, and industrial-scale energy installations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

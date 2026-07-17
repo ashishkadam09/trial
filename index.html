@@ -1,0 +1,1524 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virgin Energy | Premium Industrial Solar EPC & Technology</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Poppins Font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Global CSS is handled via index.css and Vite -->
+  </head>
+  <body>
+
+    <!-- PRE-HEADER TOP BAR -->
+    <div class="bg-dark text-white px-4 py-2 d-none d-lg-flex justify-content-between align-items-center text-uppercase" style="font-size: 11px; letter-spacing: 0.15em; background-color: var(--preheader-bg) !important; font-family: var(--font-sans); font-weight: 500; height: 36px; z-index: 1030;">
+      <div class="d-flex gap-4">
+        <span>NYSE: VRGN — $142.45 (+1.2%)</span>
+        <span>Global Presence: 24 Countries</span>
+      </div>
+      <div class="d-flex gap-4">
+        <a href="#investor" class="text-white text-decoration-none hover-orange" style="transition: color 0.3s ease;">Investor Relations</a>
+        <span class="text-white-50">|</span>
+        <a href="#compliance" class="text-white text-decoration-none hover-orange" style="transition: color 0.3s ease;">Sustainability Report 2024</a>
+      </div>
+    </div>
+
+    <!-- STICKY NAVBAR HEADER -->
+    <header id="app-header" class="sticky-top custom-navbar">
+      <nav class="navbar navbar-expand-lg navbar-dark py-3" id="main-nav">
+        <div class="container">
+          <!-- Logo & Brand Name -->
+          <a class="navbar-brand d-flex align-items-center gap-2" href="#home" id="brand-logo-link">
+            <i class="bi bi-sun-fill text-warning fs-3" id="brand-icon"></i>
+            <span class="fs-4 text-uppercase fw-bold" id="brand-text">Virgin Energy</span>
+          </a>
+          
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation" id="nav-toggle-btn">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          
+          <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1" id="navbar-links-list">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home" id="nav-link-home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about" id="nav-link-about">About Us</a>
+              </li>
+              
+              <!-- Services Dropdown -->
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Services
+                </a>
+                <ul class="dropdown-menu p-2 accent-border-top" aria-labelledby="servicesDropdown" id="services-dropdown-list">
+                  <li><a class="dropdown-item py-2" href="#services" id="drop-service-all">All Solar EPC Services</a></li>
+                  <li><hr class="dropdown-divider border-secondary"></li>
+                  <li><a class="dropdown-item py-2" href="#services?section=residential" id="drop-service-res">Residential Solar</a></li>
+                  <li><a class="dropdown-item py-2" href="#services?section=commercial" id="drop-service-com">C&I Solar Systems</a></li>
+                  <li><a class="dropdown-item py-2" href="#services?section=utility" id="drop-service-util">Utility Scale Solar</a></li>
+                  <li><a class="dropdown-item py-2" href="#services?section=structures" id="drop-service-struct">Solar Structures</a></li>
+                </ul>
+              </li>
+              
+              <!-- Mega Menu for Products -->
+              <li class="nav-item dropdown mega-menu">
+                <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                  Products
+                </a>
+                <div class="dropdown-menu mega-menu-content border-0 w-100 left-0" aria-labelledby="productsDropdown" id="products-mega-menu">
+                  <div class="container">
+                    <div class="row" id="mega-menu-grid">
+                      <!-- Mega columns are dynamically rendered by JavaScript to keep HTML clean & flexible -->
+                    </div>
+                  </div>
+                </div>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link" href="#portfolio" id="nav-link-portfolio">Portfolio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#investor" id="nav-link-investor">Investors</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#om" id="nav-link-om">O&M</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#careers" id="nav-link-careers">Careers</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact" id="nav-link-contact">Contact</a>
+              </li>
+            </ul>
+            
+            <!-- Navbar Action Buttons -->
+            <div class="d-flex align-items-center gap-3" id="navbar-actions-container">
+              <button class="btn text-light fs-5 p-1 bg-transparent border-0" id="search-trigger" aria-label="Search Site">
+                <i class="bi bi-search"></i>
+              </button>
+              <button class="btn p-0 border-0 d-flex align-items-center justify-content-center" id="theme-toggle-btn" aria-label="Toggle Dark Mode" style="width: 38px; height: 38px; background-color: transparent; color: var(--text-primary); transition: var(--transition-smooth);">
+                <i class="bi bi-moon-fill fs-5" id="theme-toggle-icon"></i>
+              </button>
+              <a href="#contact" class="btn btn-primary-custom" id="header-cta-btn">Get a Quote</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN APP CONTENT CONTAINER (Dynamic Corporate Views) -->
+    <main id="main-content-wrapper">
+
+      <!-- 1. HOME VIEW -->
+      <section id="view-home" class="app-view active fade-in-up">
+        <!-- Hero Banner -->
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+          <div class="carousel-inner" id="hero-carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active" id="hero-slide-1">
+              <div class="hero-slider-item" style="background-image: linear-gradient(rgba(11, 35, 67, 0.85), rgba(11, 35, 67, 0.65)), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1920&q=80');">
+                <div class="container hero-content">
+                  <span class="badge bg-warning text-dark text-uppercase mb-3 px-3 py-2 fw-semibold" id="slide-1-badge">Tier-1 EPC Contractor</span>
+                  <h1 class="display-3 text-white mb-4" id="slide-1-title">Powering Heavy Industries with Solar Innovation</h1>
+                  <p class="lead text-light-50 mb-5 fs-5" id="slide-1-desc">Virgin Energy delivers utility-scale engineering, procurement, and construction (EPC) solutions, boosting energy productivity and commercial sustainability globally.</p>
+                  <div class="d-flex gap-3 flex-wrap" id="slide-1-actions">
+                    <a href="#services" class="btn btn-primary-custom">Explore Our Services</a>
+                    <a href="#contact" class="btn btn-light-custom">Feasibility Analysis</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item" id="hero-slide-2">
+              <div class="hero-slider-item" style="background-image: linear-gradient(rgba(11, 35, 67, 0.85), rgba(11, 35, 67, 0.65)), url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1920&q=80');">
+                <div class="container hero-content">
+                  <span class="badge bg-warning text-dark text-uppercase mb-3 px-3 py-2 fw-semibold" id="slide-2-badge">High-Efficiency Solar Modules</span>
+                  <h1 class="display-3 text-white mb-4" id="slide-2-title">Next-Generation Solar Power Infrastructure</h1>
+                  <p class="lead text-light-50 mb-5 fs-5" id="slide-2-desc">Explore our top-of-the-line Mono PERC and TOPCon Bifacial panels designed to maximize energy yields in hostile industrial and weather environments.</p>
+                  <div class="d-flex gap-3 flex-wrap" id="slide-2-actions">
+                    <a href="#products" class="btn btn-primary-custom">View Product Catalog</a>
+                    <a href="#portfolio" class="btn btn-light-custom">Our Projects</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Carousel Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" id="carousel-prev-btn">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" id="carousel-next-btn">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <!-- Company Overview -->
+        <div class="section-padding bg-white" id="home-overview">
+          <div class="container">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6" id="home-overview-text-col">
+                <div class="pe-lg-4">
+                  <h6 class="text-uppercase text-warning fw-bold mb-3" id="home-overview-subtitle">Corporate Overview</h6>
+                  <h2 class="display-5 mb-4" id="home-overview-title">Industrial Energy Transition Pioneers</h2>
+                  <p class="text-muted mb-4 fs-5" id="home-overview-para1">Virgin Energy is a premium global manufacturer and full-lifecycle Solar EPC firm. We build reliable, high-performing green energy infrastructure for utility companies, manufacturing plants, and large-scale commercial facilities.</p>
+                  <p class="text-muted mb-4" id="home-overview-para2">With over two decades of engineering heritage, we integrate state-of-the-art TOPCon Bifacial panels, premium mounting structures, intelligent SCADA performance tracking, and meticulous civil works to ensure standard production guarantees.</p>
+                  <div class="row g-3 mt-2" id="home-overview-bullets">
+                    <div class="col-sm-6 d-flex align-items-center gap-2">
+                      <i class="bi bi-patch-check-fill text-warning fs-4"></i>
+                      <span class="fw-semibold">Tier-1 Class Materials</span>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center gap-2">
+                      <i class="bi bi-patch-check-fill text-warning fs-4"></i>
+                      <span class="fw-semibold">ISO 9001, 14001, 45001 Certified</span>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center gap-2">
+                      <i class="bi bi-patch-check-fill text-warning fs-4"></i>
+                      <span class="fw-semibold">Turnkey EPC Capabilities</span>
+                    </div>
+                    <div class="col-sm-6 d-flex align-items-center gap-2">
+                      <i class="bi bi-patch-check-fill text-warning fs-4"></i>
+                      <span class="fw-semibold">25-Year Production Warranty</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6" id="home-overview-img-col">
+                <div class="position-relative">
+                  <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=800&q=80" alt="Virgin Energy Solar EPC Plant" class="img-fluid rounded shadow-lg w-100" id="overview-image-1">
+                  <div class="position-absolute bottom-0 start-0 bg-dark p-4 text-white rounded-end d-none d-sm-block border-start border-warning border-4" id="overview-badge">
+                    <h4 class="mb-1" id="overview-badge-title">25 Years</h4>
+                    <p class="mb-0 text-white-50" id="overview-badge-desc">Performance Guarantee</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Solar EPC Services Overview -->
+        <div class="section-padding bg-light" id="home-epc-services">
+          <div class="container">
+            <div class="text-center max-w-7xl mx-auto mb-5" id="home-epc-header">
+              <h6 class="text-uppercase text-warning fw-bold mb-3">Our Core Solutions</h6>
+              <h2 class="display-5 mb-4">Turnkey Solar EPC Services</h2>
+              <p class="text-muted max-w-2xl mx-auto">We manage your transition to solar energy from initial feasibility studies and system design to structural fabrication, grid-connection, and lifetime O&M operations.</p>
+            </div>
+            
+            <div class="row g-4" id="home-epc-grid">
+              <!-- Service Card 1 -->
+              <div class="col-md-6 col-lg-3" id="epc-card-res">
+                <div class="corporate-card h-100 accent-border-top">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-house-door"></i></div>
+                  <h4 class="h5 mb-3">Residential Solar</h4>
+                  <p class="text-muted small">High-efficiency solar solutions designed for modern eco-conscious residential estates and luxury villas.</p>
+                  <a href="#services?section=residential" class="text-warning text-decoration-none fw-semibold d-inline-flex align-items-center gap-2 mt-3">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+              <!-- Service Card 2 -->
+              <div class="col-md-6 col-lg-3" id="epc-card-com">
+                <div class="corporate-card h-100 accent-border-top">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-building"></i></div>
+                  <h4 class="h5 mb-3">Commercial & Industrial</h4>
+                  <p class="text-muted small">Optimized rooftop, carport, and ground-mount systems to slash operational overheads for factories and businesses.</p>
+                  <a href="#services?section=commercial" class="text-warning text-decoration-none fw-semibold d-inline-flex align-items-center gap-2 mt-3">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+              <!-- Service Card 3 -->
+              <div class="col-md-6 col-lg-3" id="epc-card-util">
+                <div class="corporate-card h-100 accent-border-top">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-grid-3x3-gap"></i></div>
+                  <h4 class="h5 mb-3">Utility Scale Projects</h4>
+                  <p class="text-muted small">Multi-megawatt solar energy parks engineered with precision, grid-coupling substations, and active SCADA tracking.</p>
+                  <a href="#services?section=utility" class="text-warning text-decoration-none fw-semibold d-inline-flex align-items-center gap-2 mt-3">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+              <!-- Service Card 4 -->
+              <div class="col-md-6 col-lg-3" id="epc-card-struct">
+                <div class="corporate-card h-100 accent-border-top">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-nut"></i></div>
+                  <h4 class="h5 mb-3">Solar Structures</h4>
+                  <p class="text-muted small">Custom-engineered tracker and fixed mounting racks constructed with premium galvanized GI steel.</p>
+                  <a href="#services?section=structures" class="text-warning text-decoration-none fw-semibold d-inline-flex align-items-center gap-2 mt-3">Learn More <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Products -->
+        <div class="section-padding bg-white" id="home-featured-products">
+          <div class="container">
+            <div class="row align-items-end mb-5" id="home-featured-products-header">
+              <div class="col-md-8">
+                <h6 class="text-uppercase text-warning fw-bold mb-3">Engineered Excellence</h6>
+                <h2 class="display-5 mb-0">Featured Solar Technology</h2>
+              </div>
+              <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                <a href="#products" class="btn btn-secondary-custom">View All Products</a>
+              </div>
+            </div>
+            
+            <div class="row g-4" id="home-featured-products-grid">
+              <!-- Featured Product 1 -->
+              <div class="col-md-6 col-lg-3" id="feat-prod-1">
+                <div class="product-card">
+                  <div class="product-image-container">
+                    <span class="product-tag">Hot</span>
+                    <i class="bi bi-border-all fs-1 text-secondary"></i>
+                  </div>
+                  <div class="p-4 d-flex flex-column flex-grow-1">
+                    <h5 class="h6 mb-1 text-muted">Solar Modules</h5>
+                    <h4 class="h5 mb-2">TOPCon Bifacial Panel</h4>
+                    <p class="text-muted small flex-grow-1">Bifacial solar technology with N-type TOPCon cells offering up to 23.2% efficiency and excellent rear-side gain.</p>
+                    <a href="#products" class="btn btn-primary-custom btn-sm mt-3 w-100">Enquire Now</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Featured Product 2 -->
+              <div class="col-md-6 col-lg-3" id="feat-prod-2">
+                <div class="product-card">
+                  <div class="product-image-container">
+                    <span class="product-tag">Premium</span>
+                    <i class="bi bi-cpu fs-1 text-secondary"></i>
+                  </div>
+                  <div class="p-4 d-flex flex-column flex-grow-1">
+                    <h5 class="h6 mb-1 text-muted">Inverters</h5>
+                    <h4 class="h5 mb-2">Hybrid Multi-MPPT Inverter</h4>
+                    <p class="text-muted small flex-grow-1">Industrial string hybrid inverter featuring 10 individual MPPTs, backup battery integration, and 99.1% efficiency.</p>
+                    <a href="#products" class="btn btn-primary-custom btn-sm mt-3 w-100">Enquire Now</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Featured Product 3 -->
+              <div class="col-md-6 col-lg-3" id="feat-prod-3">
+                <div class="product-card">
+                  <div class="product-image-container">
+                    <span class="product-tag">Heavy Duty</span>
+                    <i class="bi bi-building-fill-up fs-1 text-secondary"></i>
+                  </div>
+                  <div class="p-4 d-flex flex-column flex-grow-1">
+                    <h5 class="h6 mb-1 text-muted">Mounting Structures</h5>
+                    <h4 class="h5 mb-2">Dual-Axis Tracking Rack</h4>
+                    <p class="text-muted small flex-grow-1">Robust hot-dip galvanized dual-axis mounting racks with smart sun tracking sensors to boost production by 35%.</p>
+                    <a href="#products" class="btn btn-primary-custom btn-sm mt-3 w-100">Enquire Now</a>
+                  </div>
+                </div>
+              </div>
+              <!-- Featured Product 4 -->
+              <div class="col-md-6 col-lg-3" id="feat-prod-4">
+                <div class="product-card">
+                  <div class="product-image-container">
+                    <span class="product-tag">Smart Tech</span>
+                    <i class="bi bi-activity fs-1 text-secondary"></i>
+                  </div>
+                  <div class="p-4 d-flex flex-column flex-grow-1">
+                    <h5 class="h6 mb-1 text-muted">Monitoring Systems</h5>
+                    <h4 class="h5 mb-2">SCADA Enterprise Platform</h4>
+                    <p class="text-muted small flex-grow-1">Industrial cloud-based SCADA system with remote string monitoring, string diagnostics, and automated alerts.</p>
+                    <a href="#products" class="btn btn-primary-custom btn-sm mt-3 w-100">Enquire Now</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Company Statistics -->
+        <div class="section-padding bg-industrial-dark" id="home-statistics" style="background-image: linear-gradient(rgba(11, 19, 41, 0.95), rgba(11, 19, 41, 0.95)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center;">
+          <div class="container">
+            <div class="row g-4" id="home-stats-grid">
+              <div class="col-6 col-lg-3" id="stat-col-capacity">
+                <div class="stat-box">
+                  <div class="stat-number text-white" id="stat-val-capacity">1.5 GW+</div>
+                  <div class="text-warning font-display fw-bold text-uppercase small tracking-wider" id="stat-lbl-capacity">Capacity Installed</div>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3" id="stat-col-projects">
+                <div class="stat-box">
+                  <div class="stat-number text-white" id="stat-val-projects">450+</div>
+                  <div class="text-warning font-display fw-bold text-uppercase small tracking-wider" id="stat-lbl-projects">Megawatt Projects Done</div>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3" id="stat-col-clients">
+                <div class="stat-box">
+                  <div class="stat-number text-white" id="stat-val-clients">180+</div>
+                  <div class="text-warning font-display fw-bold text-uppercase small tracking-wider" id="stat-lbl-clients">Fortune 500 Clients</div>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3" id="stat-col-countries">
+                <div class="stat-box">
+                  <div class="stat-number text-white" id="stat-val-countries">24+</div>
+                  <div class="text-warning font-display fw-bold text-uppercase small tracking-wider" id="stat-lbl-countries">Countries Served</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Projects -->
+        <div class="section-padding bg-white" id="home-featured-projects">
+          <div class="container">
+            <div class="row align-items-end mb-5" id="home-feat-projects-header">
+              <div class="col-md-8">
+                <h6 class="text-uppercase text-warning fw-bold mb-3">Case Studies</h6>
+                <h2 class="display-5 mb-0">Featured Solar Installations</h2>
+              </div>
+              <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                <a href="#portfolio" class="btn btn-secondary-custom">Explore Portfolio</a>
+              </div>
+            </div>
+            
+            <div class="row g-4" id="home-featured-projects-grid">
+              <!-- Project 1 -->
+              <div class="col-md-6 col-lg-4" id="home-proj-1">
+                <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                  <div class="portfolio-img-overlay"></div>
+                  <div class="portfolio-card-content">
+                    <span class="badge bg-warning text-dark mb-2">Utility</span>
+                    <h4 class="h4 mb-1">Thar Desert Megawatt Park</h4>
+                    <p class="text-light-50 small mb-0"><i class="bi bi-geo-alt-fill text-warning me-1"></i> Rajasthan, India</p>
+                    <div class="portfolio-specs">
+                      <hr class="border-secondary my-2">
+                      <div class="row text-white-50 small">
+                        <div class="col-6">Capacity: <strong>120 MW</strong></div>
+                        <div class="col-6">Client: <strong>National Grid</strong></div>
+                        <div class="col-6">Year: <strong>2024</strong></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Project 2 -->
+              <div class="col-md-6 col-lg-4" id="home-proj-2">
+                <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1548613053-220e2a859d99?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                  <div class="portfolio-img-overlay"></div>
+                  <div class="portfolio-card-content">
+                    <span class="badge bg-warning text-dark mb-2">Industrial</span>
+                    <h4 class="h4 mb-1">Automobile Giga-Factory Roof</h4>
+                    <p class="text-light-50 small mb-0"><i class="bi bi-geo-alt-fill text-warning me-1"></i> Bavaria, Germany</p>
+                    <div class="portfolio-specs">
+                      <hr class="border-secondary my-2">
+                      <div class="row text-white-50 small">
+                        <div class="col-6">Capacity: <strong>14.5 MW</strong></div>
+                        <div class="col-6">Client: <strong>AutoCorp Group</strong></div>
+                        <div class="col-6">Year: <strong>2025</strong></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Project 3 -->
+              <div class="col-md-6 col-lg-4" id="home-proj-3">
+                <div class="portfolio-card" style="background-image: url('https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=600&q=80'); background-size: cover; background-position: center;">
+                  <div class="portfolio-img-overlay"></div>
+                  <div class="portfolio-card-content">
+                    <span class="badge bg-warning text-dark mb-2">Commercial</span>
+                    <h4 class="h4 mb-1">Corporate Eco-Park Carport</h4>
+                    <p class="text-light-50 small mb-0"><i class="bi bi-geo-alt-fill text-warning me-1"></i> California, USA</p>
+                    <div class="portfolio-specs">
+                      <hr class="border-secondary my-2">
+                      <div class="row text-white-50 small">
+                        <div class="col-6">Capacity: <strong>3.2 MW</strong></div>
+                        <div class="col-6">Client: <strong>Vertex Tech Corp</strong></div>
+                        <div class="col-6">Year: <strong>2025</strong></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Industries We Serve -->
+        <div class="section-padding bg-light" id="home-industries">
+          <div class="container">
+            <div class="text-center max-w-7xl mx-auto mb-5" id="home-ind-header">
+              <h6 class="text-uppercase text-warning fw-bold mb-3">Sector Expertise</h6>
+              <h2 class="display-5 mb-4">Industries We Serve</h2>
+              <p class="text-muted max-w-2xl mx-auto">Different industries require unique structural designs, solar technologies, and electrical configurations. We offer bespoke engineering for major sectors.</p>
+            </div>
+            
+            <div class="row g-4" id="home-ind-grid">
+              <div class="col-md-6 col-lg-3" id="ind-card-agri">
+                <div class="corporate-card h-100 text-center py-4 bg-white">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-water"></i></div>
+                  <h4 class="h5 mb-2">Agriculture</h4>
+                  <p class="text-muted small mb-0">Solar microgrid irrigation systems, crop cover solar shields, and farm building powering.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3" id="ind-card-mfg">
+                <div class="corporate-card h-100 text-center py-4 bg-white">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-gear-wide-connected"></i></div>
+                  <h4 class="h5 mb-2">Manufacturing</h4>
+                  <p class="text-muted small mb-0">High-uptime industrial rooftop arrays to support high-draw production lines safely.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3" id="ind-card-utils">
+                <div class="corporate-card h-100 text-center py-4 bg-white">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-lightning"></i></div>
+                  <h4 class="h5 mb-2">Power Utilities</h4>
+                  <p class="text-muted small mb-0">High-tension grid-coupling solar parks with advanced sub-stations and safety compliance.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3" id="ind-card-infra">
+                <div class="corporate-card h-100 text-center py-4 bg-white">
+                  <div class="text-warning fs-1 mb-3"><i class="bi bi-building"></i></div>
+                  <h4 class="h5 mb-2">Real Estate</h4>
+                  <p class="text-muted small mb-0">Rooftop arrays and carports for premium logistics complexes, hospitals, and corporate parks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Home CTA Banner -->
+        <div class="section-padding bg-industrial-dark position-relative overflow-hidden" id="home-cta" style="background-color: #0b1329;">
+          <div class="container position-relative z-2">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-8" id="home-cta-text-col">
+                <h2 class="display-5 text-white mb-3" id="home-cta-title">Ready to slash your corporate carbon footprint?</h2>
+                <p class="lead text-white-50 mb-0" id="home-cta-desc">Contact our industrial design consultants today for a comprehensive solar viability assessment and project feasibility study at no charge.</p>
+              </div>
+              <div class="col-lg-4 text-lg-end" id="home-cta-action-col">
+                <div class="d-flex gap-3 justify-content-lg-end flex-wrap">
+                  <a href="#contact" class="btn btn-primary-custom px-4 py-3">Book Free Audit</a>
+                  <a href="#about" class="btn btn-light-custom px-4 py-3">Company Credentials</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 2. ABOUT US VIEW -->
+      <section id="view-about" class="app-view d-none">
+        <!-- Breadcrumb / Inner Header -->
+        <div class="bg-industrial-dark py-5 mb-5" style="background: linear-gradient(rgba(11, 19, 41, 0.9), rgba(11, 19, 41, 0.9)), url('https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80') center/cover;" id="about-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">About Virgin Energy</h1>
+            <p class="text-white-50 lead mb-0">Building the foundation of a carbon-free industrial future since 2001.</p>
+          </div>
+        </div>
+
+        <!-- Section 1: Company Overview -->
+        <div class="container my-5" id="about-overview-section">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <h6 class="text-uppercase text-warning fw-bold mb-3">Company Overview</h6>
+              <h2 class="display-6 mb-4">Engineering Clean Energy Assets for Generations</h2>
+              <p class="text-muted">Virgin Energy is a premium energy technology supplier and solar EPC firm. Headquartered in a state-of-the-art corporate facility, we have designed, delivered, and synchronized over 1.5 gigawatts of solar power assets across the globe.</p>
+              <p class="text-muted">Our scope of services covers the entire lifetime value chain: customized layout development, architectural framing engineering, smart supply procuring, complete structural installation, grid interconnection, high-voltage civil engineering, and remote SCADA control room operations.</p>
+              <p class="text-muted">We serve large multi-national corporations, steel mills, assembly plants, state utility entities, and luxury property managers with pristine engineering and unmatched production guarantees.</p>
+            </div>
+            <div class="col-lg-6">
+              <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80" alt="Virgin Energy Solar Panels" class="img-fluid rounded shadow-lg">
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Why Choose Us -->
+        <div class="bg-light py-5 my-5" id="about-why-us-section">
+          <div class="container py-3">
+            <div class="text-center max-w-7xl mx-auto mb-5">
+              <h6 class="text-uppercase text-warning fw-bold mb-3">Our Edge</h6>
+              <h2 class="display-6 mb-4">Why Choose Virgin Energy</h2>
+              <p class="text-muted max-w-2xl mx-auto">We provide elite engineering values, tier-1 component selections, and highly disciplined site-safety protocols.</p>
+            </div>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="corporate-card bg-white h-100 border-start border-warning border-4">
+                  <h4 class="h5 mb-3">Pristine Engineering Heritage</h4>
+                  <p class="text-muted small">Our design desks are staffed by IEEE/IEC certified system planners with hundreds of operating solar megawatts of project experience.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="corporate-card bg-white h-100 border-start border-warning border-4">
+                  <h4 class="h5 mb-3">Tier-1 Class Sourcing</h4>
+                  <p class="text-muted small">We only use top-tier solar modules, highly reliable hybrid string inverters, and premium structures with hot-dip galvanized coating.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="corporate-card bg-white h-100 border-start border-warning border-4">
+                  <h4 class="h5 mb-3">Production Performance Bond</h4>
+                  <p class="text-muted small">We guarantee operational uptimes and raw energy outputs under strict legal performance bonds, backed by premium reinsurance.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 3: Vision & Mission -->
+        <div class="container my-5" id="about-vision-section">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=800&q=80" alt="Solar Farm Vision" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-lg-6">
+              <div class="mb-5">
+                <h4 class="h3 display-font d-flex align-items-center gap-2 mb-3">
+                  <i class="bi bi-eye text-warning"></i> Our Corporate Vision
+                </h4>
+                <p class="text-muted">To be the absolute standard in heavy-industry green energy transition. We aim to power 10,000 industrial facilities globally with customized, zero-maintenance solar energy frameworks, creating a reliable decentralized grid structure.</p>
+              </div>
+              <div class="mb-5">
+                <h4 class="h3 display-font d-flex align-items-center gap-2 mb-3">
+                  <i class="bi bi-rocket-takeoff text-warning"></i> Our Corporate Mission
+                </h4>
+                <p class="text-muted">To design, engineer, and install top-tier, reliable solar energy platforms that eliminate operating expenses, boost industrial uptime, and contribute to verifiable decarbonization targets without compromising electrical stability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 3. SOLAR EPC SERVICES VIEW -->
+      <section id="view-services" class="app-view d-none">
+        <!-- Services Header -->
+        <div class="bg-industrial-dark py-5 mb-5" style="background: linear-gradient(rgba(11, 19, 41, 0.9), rgba(11, 19, 41, 0.9)), url('https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=80') center/cover;" id="services-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Solar EPC Services</h1>
+            <p class="text-white-50 lead mb-0">Turnkey engineering, manufacturing, and installation for major sectors.</p>
+          </div>
+        </div>
+
+        <!-- Section 1: Residential Solar -->
+        <div class="py-5" id="service-section-residential">
+          <div class="container">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" alt="Residential Solar" class="img-fluid rounded shadow-lg">
+              </div>
+              <div class="col-lg-6">
+                <span class="badge bg-warning text-dark text-uppercase mb-2 px-3 py-2 fw-semibold">01 / Residential Solar</span>
+                <h2 class="display-6 mb-4">Elite Residential Solar Platforms</h2>
+                <p class="text-muted">We provide high-end, visual-grade solar installations for luxury villas, modern residential estates, and sustainable residential complexes. Our systems pair clean architectural profiles with maximize energy yields.</p>
+                <h4 class="h5 mt-4 mb-3">Technical Features:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Ultra-low profile frameless TOPCon solar modules.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Smart hybrid micro-inverters with safe low-voltage DC lines.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Integrated backup battery packs (LiFePO4) with fast switchovers.</li>
+                </ul>
+                <h4 class="h5 mt-4 mb-3">Business Benefits:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Reduce grid power imports by up to 90%.</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Zero power outage risks during extreme local grid dropouts.</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom">Request Residential Estimate</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-secondary container my-5">
+
+        <!-- Section 2: Commercial & Industrial Solar (Image Right) -->
+        <div class="py-5" id="service-section-commercial">
+          <div class="container">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6 order-lg-2">
+                <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=800&q=80" alt="C&I Solar Systems" class="img-fluid rounded shadow-lg">
+              </div>
+              <div class="col-lg-6 order-lg-1">
+                <span class="badge bg-warning text-dark text-uppercase mb-2 px-3 py-2 fw-semibold">02 / C&I Solar Systems</span>
+                <h2 class="display-6 mb-4">Commercial & Industrial Solar Arrays</h2>
+                <p class="text-muted">Slash operating overheads and secure carbon credits with customized factory rooftop, warehouse, and carport structures. Designed to handle high-vibration, corrosive, and heavy load structures with extreme reliability.</p>
+                <h4 class="h5 mt-4 mb-3">Technical Features:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> High-yield Mono PERC modules with localized hot-spot protections.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Heavy-duty dual-string multi-MPPT industrial inverters.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Leak-proof roof mounting systems with non-penetrating clamping options.</li>
+                </ul>
+                <h4 class="h5 mt-4 mb-3">Business Benefits:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Boost EBITDA margins via predictable energy rates over 25 years.</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Verifiable ESG metrics for global supply chain and investor auditing.</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom">Get Industrial Feasibility Study</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-secondary container my-5">
+
+        <!-- Section 3: Utility Scale Solar Projects (Image Left) -->
+        <div class="py-5" id="service-section-utility">
+          <div class="container">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1548613053-220e2a859d99?auto=format&fit=crop&w=800&q=80" alt="Utility Scale Solar Projects" class="img-fluid rounded shadow-lg">
+              </div>
+              <div class="col-lg-6">
+                <span class="badge bg-warning text-dark text-uppercase mb-2 px-3 py-2 fw-semibold">03 / Utility Solar Projects</span>
+                <h2 class="display-6 mb-4">Utility-Scale Multi-Megawatt Power Parks</h2>
+                <p class="text-muted">We execute massive multi-megawatt solar projects from greenfield site leveling to high-voltage transmission substation construction. Designed to feed power back into regional grids with zero disruptions.</p>
+                <h4 class="h5 mt-4 mb-3">Technical Features:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> N-type TOPCon Bifacial panels targeting rear-side yield maximization.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Smart single-axis trackers with dynamic wind stow-mode sensors.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Substation civil engineering with premium LT/HT switchgear panels.</li>
+                </ul>
+                <h4 class="h5 mt-4 mb-3">Business Benefits:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Maximized capacity utilization factors (CUF) and yield output.</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Solid, multi-decade capital returns on investment backed by state-regulated PPA.</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom">Connect with Utility Experts</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-secondary container my-5">
+
+        <!-- Section 4: Solar Structures (Image Right) -->
+        <div class="py-5" id="service-section-structures">
+          <div class="container">
+            <div class="row align-items-center g-5">
+              <div class="col-lg-6 order-lg-2">
+                <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=800&q=80" alt="Solar Structures" class="img-fluid rounded shadow-lg">
+              </div>
+              <div class="col-lg-6 order-lg-1">
+                <span class="badge bg-warning text-dark text-uppercase mb-2 px-3 py-2 fw-semibold">04 / Mounting Structures</span>
+                <h2 class="display-6 mb-4">Custom Engineered Steel Mounting Structures</h2>
+                <p class="text-muted">Virgin Energy custom-engineers fixed and tracking steel mounting structures in our own high-tech metal manufacturing plants. Each system is structural-certified to handle wind loads up to 180 km/h.</p>
+                <h4 class="h5 mt-4 mb-3">Technical Features:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Hot-dip galvanized (HDG) coating with thickness over 80 microns.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Precision pre-machined Sigma, C, and Base profiles for rapid assembly.</li>
+                  <li class="mb-2"><i class="bi bi-chevron-right text-warning me-2"></i> Heavy-duty stainless steel fasteners and anti-corrosive module clamps.</li>
+                </ul>
+                <h4 class="h5 mt-4 mb-3">Business Benefits:</h4>
+                <ul class="list-unstyled text-muted ps-2 mb-4">
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> 25-year structural corrosion warranty in aggressive industrial/coastal areas.</li>
+                  <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Faster on-site assembly, slashing EPC labor budgets by 30%.</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary-custom">Request Structural Catalog</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 4. PRODUCTS VIEW (Left Sticky Tabs, Right Product Cards) -->
+      <section id="view-products" class="app-view d-none">
+        <!-- Products Header -->
+        <div class="bg-industrial-dark py-5 mb-5" id="products-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Our Product Catalog</h1>
+            <p class="text-white-50 lead mb-0">High-efficiency, certified components for heavy industrial solar applications.</p>
+          </div>
+        </div>
+
+        <div class="container my-5">
+          <div class="row">
+            <!-- Left Side Sticky Tab Menu (15 Categories) -->
+            <div class="col-lg-4 col-xl-3 mb-4">
+              <div class="sticky-tabs-container" id="products-tabs-list-wrapper">
+                <h5 class="p-2 border-bottom border-secondary pb-3 mb-3 display-font fw-bold" id="tabs-heading">Categories</h5>
+                <div class="d-flex flex-column" id="products-tabs-list" role="tablist" aria-orientation="vertical">
+                  <!-- JS will dynamically inject the 15 categories here -->
+                </div>
+              </div>
+            </div>
+            
+            <!-- Right Side Product Cards -->
+            <div class="col-lg-8 col-xl-9">
+              <div class="d-flex justify-content-between align-items-center mb-4" id="products-header-row">
+                <h3 class="display-font fs-4 mb-0" id="current-category-title">Solar Modules</h3>
+                <span class="badge bg-warning text-dark py-2 px-3 fw-bold" id="current-category-count">4 Products Available</span>
+              </div>
+              
+              <!-- Product Grid -->
+              <div class="row g-4" id="products-grid">
+                <!-- JS will dynamically inject the 4 products for the active category here -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 5. PROJECT PORTFOLIO VIEW (Masonry, filters, hover anims) -->
+      <section id="view-portfolio" class="app-view d-none">
+        <!-- Portfolio Header -->
+        <div class="bg-industrial-dark py-5 mb-5" id="portfolio-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Our Case Studies</h1>
+            <p class="text-white-50 lead mb-0">Explore our clean energy infrastructure project track record.</p>
+          </div>
+        </div>
+
+        <div class="container my-5">
+          <!-- Filters Row -->
+          <div class="d-flex justify-content-center gap-2 flex-wrap mb-5" id="portfolio-filters-container">
+            <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+            <button class="filter-btn" data-filter="utility" id="filter-utility">Utility Scale</button>
+            <button class="filter-btn" data-filter="industrial" id="filter-industrial">Industrial</button>
+            <button class="filter-btn" data-filter="commercial" id="filter-commercial">Commercial</button>
+            <button class="filter-btn" data-filter="residential" id="filter-residential">Residential</button>
+          </div>
+
+          <!-- Masonry/Grid Portfolio Cards Container -->
+          <div class="row g-4" id="portfolio-grid">
+            <!-- JS will dynamically inject project cards here based on active filter -->
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 6. INVESTOR VIEW -->
+      <section id="view-investor" class="app-view d-none">
+        <!-- Investor Header -->
+        <div class="bg-industrial-dark py-5 mb-5" id="investor-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Investor Relations</h1>
+            <p class="text-white-50 lead mb-0">Driving high-performance financial yields through solar asset portfolios.</p>
+          </div>
+        </div>
+
+        <div class="container my-5">
+          <!-- Intro Section -->
+          <div class="row align-items-center g-5 mb-5" id="investor-relations">
+            <div class="col-lg-6">
+              <h6 class="text-uppercase text-warning fw-bold mb-3">Investor Overview</h6>
+              <h2 class="display-6 mb-4">Transparent Corporate Governance & Consistent Returns</h2>
+              <p class="text-muted">Virgin Energy is listed on national exchanges, operating under tight audit controls and strict compliance. We offer institutional and retail investors exposure to long-term carbon-free asset portfolios backed by stable state power purchase agreements.</p>
+              <p class="text-muted">Through a highly disciplined capital allocation blueprint, we maintain low leverage, maximize operational cashflows, and plow returns into high-yielding EPC project cycles with standard EBITDA yields above 15%.</p>
+            </div>
+            <div class="col-lg-6">
+              <!-- Custom Interactive financial highlights bar chart using SVG/CSS -->
+              <div class="chart-container" id="financial-highlights">
+                <h4 class="h5 mb-4 text-warning d-flex align-items-center gap-2">
+                  <i class="bi bi-graph-up-arrow"></i> Annual Revenue (USD millions)
+                </h4>
+                
+                <!-- Bar 2022 -->
+                <div class="chart-bar-group" id="financial-bar-2022">
+                  <div class="chart-label-row">
+                    <span>FY 2022</span>
+                    <strong>$210M</strong>
+                  </div>
+                  <div class="chart-bar-track">
+                    <div class="chart-bar-fill" style="width: 50%;"></div>
+                  </div>
+                </div>
+
+                <!-- Bar 2023 -->
+                <div class="chart-bar-group" id="financial-bar-2023">
+                  <div class="chart-label-row">
+                    <span>FY 2023</span>
+                    <strong>$295M</strong>
+                  </div>
+                  <div class="chart-bar-track">
+                    <div class="chart-bar-fill" style="width: 70%;"></div>
+                  </div>
+                </div>
+
+                <!-- Bar 2024 -->
+                <div class="chart-bar-group" id="financial-bar-2024">
+                  <div class="chart-label-row">
+                    <span>FY 2024</span>
+                    <strong>$415M</strong>
+                  </div>
+                  <div class="chart-bar-track">
+                    <div class="chart-bar-fill" style="width: 85%;"></div>
+                  </div>
+                </div>
+
+                <!-- Bar 2025 -->
+                <div class="chart-bar-group" id="financial-bar-2025">
+                  <div class="chart-label-row">
+                    <span>FY 2025 (Estimated)</span>
+                    <strong>$550M</strong>
+                  </div>
+                  <div class="chart-bar-track">
+                    <div class="chart-bar-fill" style="width: 100%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Annual Reports & Downloads -->
+          <div class="row g-4 my-5" id="investor-downloads-section">
+            <div class="col-lg-8" id="corporate-governance">
+              <div class="corporate-card h-100 bg-white">
+                <h3 class="display-font fs-4 mb-4 pb-2 border-bottom">Corporate Governance</h3>
+                <p class="text-muted">Our board represents leading figures in global electrical grids and manufacturing. We stick strictly to the highest ethical codes, keeping independent committee oversight of our operational frameworks.</p>
+                <div class="row g-4 mt-2">
+                  <div class="col-md-6">
+                    <h5 class="h6 text-uppercase text-warning fw-bold">Audit Committee</h5>
+                    <p class="text-muted small">Ensuring strict balance sheet compliance, tier-1 auditor verification, and comprehensive legal tax declarations.</p>
+                  </div>
+                  <div class="col-md-6">
+                    <h5 class="h6 text-uppercase text-warning fw-bold">ESG Committee</h5>
+                    <p class="text-muted small">Setting, tracking, and validating strict emission avoidance protocols, on-site safety counts, and environmental compliance.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-lg-4" id="downloads">
+              <div class="corporate-card h-100 bg-light accent-border-top">
+                <h3 class="display-font fs-4 mb-4 pb-2 border-bottom">Downloads</h3>
+                <div class="d-flex flex-column gap-3">
+                  <!-- Report 1 -->
+                  <a href="#" class="d-flex align-items-center justify-content-between p-3 bg-white rounded border text-decoration-none text-dark hover-shadow-sm border-start border-warning border-3" id="dl-annual-report">
+                    <div>
+                      <h6 class="mb-1">FY25 Annual Report</h6>
+                      <span class="text-muted small">PDF • 18.5 MB</span>
+                    </div>
+                    <i class="bi bi-download text-warning fs-4"></i>
+                  </a>
+                  <!-- Report 2 -->
+                  <a href="#" class="d-flex align-items-center justify-content-between p-3 bg-white rounded border text-decoration-none text-dark hover-shadow-sm border-start border-warning border-3" id="dl-esg-report">
+                    <div>
+                      <h6 class="mb-1">ESG Audit Deck 2025</h6>
+                      <span class="text-muted small">PDF • 8.2 MB</span>
+                    </div>
+                    <i class="bi bi-download text-warning fs-4"></i>
+                  </a>
+                  <!-- Report 3 -->
+                  <a href="#" class="d-flex align-items-center justify-content-between p-3 bg-white rounded border text-decoration-none text-dark hover-shadow-sm border-start border-warning border-3" id="dl-q4-presentation">
+                    <div>
+                      <h6 class="mb-1">Q4 Investor Presentation</h6>
+                      <span class="text-muted small">PPTX • 14.1 MB</span>
+                    </div>
+                    <i class="bi bi-download text-warning fs-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 7. OPERATIONS & MAINTENANCE VIEW (Corporate article) -->
+      <section id="view-om" class="app-view d-none">
+        <!-- O&M Header -->
+        <div class="bg-industrial-dark py-5 mb-5" id="om-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Operations & Maintenance</h1>
+            <p class="text-white-50 lead mb-0">Maximizing asset lifespans, uptime, and energy yield outputs.</p>
+          </div>
+        </div>
+
+        <div class="container my-5">
+          <div class="row g-5">
+            <!-- Article Body (Overview, Services, Maintenance types) -->
+            <div class="col-lg-8" id="om-services-article">
+              <div class="pe-lg-4">
+                <article>
+                  <h2 class="display-6 mb-4" id="overview">Overview: Maximizing Your Solar Return</h2>
+                  <p class="text-muted fs-5 leading-relaxed">Solar assets are engineered for 25+ years, but dust collection, grid variations, wire wear, and component failures can cause energy outputs to drop. Virgin Energy provides turnkey O&M services using advanced cloud diagnostics and trained technical personnel to keep solar assets producing at peak levels.</p>
+                  
+                  <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=800&q=40" alt="Solar maintenance worker checking connections" class="img-fluid rounded my-4 w-100 shadow">
+
+                  <h3 class="display-font h3 mt-5 mb-3" id="om-services">Comprehensive O&M Solutions</h3>
+                  <p class="text-muted">Our service centers offer dedicated support 24/7. We monitor arrays in real-time, sending mobile repair crews within minutes of structural or wiring faults.</p>
+
+                  <div class="row g-4 my-3">
+                    <div class="col-md-6" id="preventive-maintenance">
+                      <div class="p-4 bg-light rounded border-start border-warning border-4">
+                        <h4 class="h5 mb-2">Preventive Maintenance</h4>
+                        <p class="text-muted small mb-0">Scheduled array washings, structural bolt tightenings, thermal infrared scans of panels to spot micro-cracks before they fail, and inverter fluid cleanings.</p>
+                      </div>
+                    </div>
+                    <div class="col-md-6" id="corrective-maintenance">
+                      <div class="p-4 bg-light rounded border-start border-warning border-4">
+                        <h4 class="h5 mb-2">Corrective Maintenance</h4>
+                        <p class="text-muted small mb-0">Fast string replacements, fuse swaps, tracker realignment calibration, inverter module fixes, and rapid sub-station breaker repairs.</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <h3 class="display-font h3 mt-5 mb-3" id="performance-monitoring">Real-Time Performance Tracking</h3>
+                  <p class="text-muted mb-4">Each plant we manage is coupled with our proprietary SCADA cloud dashboard. The program monitors production parameters down to individual panel strings, using AI smart scripts to compare actual outputs with structural potential to catch degradation early.</p>
+                  
+                  <h3 class="display-font h3 mt-5 mb-3" id="benefits">Tangible Benefits</h3>
+                  <ul class="list-unstyled text-muted ps-2 mb-5">
+                    <li class="mb-2"><i class="bi bi-check-circle text-warning me-2"></i> <strong>99.5% System Uptime:</strong> Guaranteed under contract performance SLA.</li>
+                    <li class="mb-2"><i class="bi bi-check-circle text-warning me-2"></i> <strong>Asset Protection:</strong> Prevent minor heat faults from developing into full fires.</li>
+                    <li class="mb-2"><i class="bi bi-check-circle text-warning me-2"></i> <strong>Maximized Capital Return:</strong> Keeps solar assets operating at peak financial efficiency.</li>
+                  </ul>
+                </article>
+                
+                <!-- FAQ Section -->
+                <div class="my-5" id="faq">
+                  <h3 class="display-font h3 mb-4">O&M Frequently Asked Questions</h3>
+                  <div class="accordion accent-border-top" id="omAccordion">
+                    <!-- FAQ 1 -->
+                    <div class="accordion-item" id="faq-item-1">
+                      <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                          How often do solar modules need professional washing?
+                        </button>
+                      </h2>
+                      <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#omAccordion">
+                        <div class="accordion-body text-muted">
+                          In heavy industrial and dry climates, dust, chemical deposits, and soot can degrade generation by up to 1.5% weekly. We typically schedule water washings every 4 to 6 weeks, or use robotic dry brushing systems in desert locations to conserve water.
+                        </div>
+                      </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item" id="faq-item-2">
+                      <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                          What is the response window under your corrective O&M service contract?
+                        </button>
+                      </h2>
+                      <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#omAccordion">
+                        <div class="accordion-body text-muted">
+                          Our tier-1 service contracts feature guaranteed response times. If a major inverter fault or transformer issue cuts power by more than 10%, our closest field technicians are mobilized and on-site within 2 hours.
+                        </div>
+                      </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="accordion-item" id="faq-item-3">
+                      <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                          Can Virgin Energy manage O&M for plants built by other EPC firms?
+                        </button>
+                      </h2>
+                      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#omAccordion">
+                        <div class="accordion-body text-muted">
+                          Yes! We provide third-party asset audits and take over O&M operations for existing industrial systems. We often update older systems with our smart SCADA software to improve tracking and energy outputs.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- O&M Sidebar Contacts -->
+            <div class="col-lg-4" id="om-sidebar-cards">
+              <div class="position-sticky" style="top: 100px;">
+                <div class="corporate-card bg-light accent-border-top mb-4">
+                  <h4 class="h5 mb-3">Request O&M Quote</h4>
+                  <p class="text-muted small">Own an industrial solar plant that is underperforming? Request a full thermal scan and site audit from our O&M crews.</p>
+                  <a href="#contact" class="btn btn-primary-custom w-100 text-center">Book Site Audit</a>
+                </div>
+                
+                <div class="corporate-card bg-white">
+                  <h4 class="h5 mb-3">Service Hotlines</h4>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="text-warning fs-3"><i class="bi bi-telephone-outbound"></i></div>
+                    <div>
+                      <h6 class="mb-0 small text-muted">Emergency Desk (24/7)</h6>
+                      <strong class="text-dark">1-800-VIRGIN-OM</strong>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center gap-3">
+                    <div class="text-warning fs-3"><i class="bi bi-envelope-at"></i></div>
+                    <div>
+                      <h6 class="mb-0 small text-muted">O&M Operations</h6>
+                      <strong class="text-dark">om@virginenergy.com</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 8. COMPLIANCE VIEW (No page hero, No header, only footer visible) -->
+      <section id="view-compliance" class="app-view d-none">
+        <div class="container py-5 my-5" id="compliance-main-content">
+          <div class="max-w-7xl mx-auto">
+            <!-- Back Button to Home -->
+            <div class="mb-4">
+              <a href="#home" class="btn btn-sm btn-secondary-custom d-inline-flex align-items-center gap-2" id="compliance-back-btn">
+                <i class="bi bi-arrow-left"></i> Return to Corporate Website
+              </a>
+            </div>
+
+            <div class="border-bottom border-secondary pb-4 mb-5">
+              <h1 class="display-4 text-dark fw-bold">Regulatory Compliance & ISO Standards</h1>
+              <p class="text-muted mb-0">Detailed legal statements, international system standards, and safety compliances.</p>
+            </div>
+
+            <!-- Certifications Section -->
+            <div class="row g-4 mb-5" id="compliance-certs">
+              <div class="col-md-6 col-lg-3">
+                <div class="p-4 bg-light rounded text-center h-100">
+                  <h4 class="h2 text-warning font-display fw-bold mb-2">ISO 9001</h4>
+                  <p class="text-dark fw-semibold mb-1">Quality Management</p>
+                  <p class="text-muted small mb-0">Certified global engineering workflows and strict procurement quality audits.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="p-4 bg-light rounded text-center h-100">
+                  <h4 class="h2 text-warning font-display fw-bold mb-2">ISO 14001</h4>
+                  <p class="text-dark fw-semibold mb-1">Environmental Management</p>
+                  <p class="text-muted small mb-0">Minimizing waste during solar panel manufacturing and site excavations.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="p-4 bg-light rounded text-center h-100">
+                  <h4 class="h2 text-warning font-display fw-bold mb-2">ISO 45001</h4>
+                  <p class="text-dark fw-semibold mb-1">Occupational Health & Safety</p>
+                  <p class="text-muted small mb-0">Zero incident protocols for high-voltage civil and climbing operations.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <div class="p-4 bg-light rounded text-center h-100">
+                  <h4 class="h2 text-warning font-display fw-bold mb-2">CE / UL</h4>
+                  <p class="text-dark fw-semibold mb-1">Electrical Safeguard</p>
+                  <p class="text-muted small mb-0">All electrical panels, switchgears, and cables are thoroughly tested and certified.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="row g-5">
+              <div class="col-lg-8" id="compliance-articles">
+                <!-- ISO Standards -->
+                <div class="mb-5" id="iso-standards">
+                  <h3 class="display-font fs-3 mb-3 text-dark">1. International Quality Standards</h3>
+                  <p class="text-muted">Virgin Energy manufactures solar modules and mounts in certified facilities, holding active ISO 9001, ISO 14001, and ISO 45001 credentials. Every batch of panels is evaluated by TÜV SÜD for performance, mechanical loading, and hail damage endurance to verify standard lifetimes.</p>
+                </div>
+
+                <!-- Safety Standards -->
+                <div class="mb-5" id="safety-standards">
+                  <h3 class="display-font fs-3 mb-3 text-dark">2. High-Voltage Electrical & Site Safety</h3>
+                  <p class="text-muted">Our on-site engineering crews operate under strict hazard identification and risk control guidelines. High-voltage connections are executed by authorized grid technicians. Personal Protective Equipment (PPE) is mandatory, and safety signage is set up around active build areas before work begins.</p>
+                </div>
+
+                <!-- Environmental Compliance -->
+                <div class="mb-5" id="environmental-compliance">
+                  <h3 class="display-font fs-3 mb-3 text-dark">3. Environmental Impact & Panel Recycling</h3>
+                  <p class="text-muted">We adhere to global waste electrical and electronic equipment (WEEE) regulations. Virgin Energy is an active member of PV Cycle networks, ensuring that decommissioned solar modules, copper cabling, and steel racks are recycled to prevent landfill pollution.</p>
+                </div>
+
+                <!-- Government Regulations -->
+                <div class="mb-5" id="government-regulations">
+                  <h3 class="display-font fs-3 mb-3 text-dark">4. Government Grid Connection Compliance</h3>
+                  <p class="text-muted">We coordinate with local electric regulators to secure grid access and feed-in tariff certifications. Our engineering plans are compliant with standard utility grid codes, ensuring protection against power feedback issues, electrical surges, and line problems.</p>
+                </div>
+              </div>
+
+              <!-- Compliance contact details sidebar -->
+              <div class="col-lg-4" id="compliance-sidebar">
+                <div class="p-4 bg-light rounded">
+                  <h4 class="h5 mb-3">Compliance Officer</h4>
+                  <p class="text-muted small">For regulatory filings, certification questions, or compliance audits, contact our compliance office.</p>
+                  <hr class="border-secondary my-3">
+                  <p class="mb-1 text-dark small"><strong>Email:</strong> legal@virginenergy.com</p>
+                  <p class="mb-0 text-dark small"><strong>Direct Line:</strong> +1 (800) 555-REG-COMP</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 9. CAREERS VIEW (One section, two column layout) -->
+      <section id="view-careers" class="app-view d-none">
+        <!-- Careers Header -->
+        <div class="bg-industrial-dark py-5 mb-5" id="careers-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Join Virgin Energy</h1>
+            <p class="text-white-50 lead mb-0">Build the clean energy infrastructure of tomorrow with top experts.</p>
+          </div>
+        </div>
+
+        <div class="container my-5">
+          <div class="row g-5">
+            <!-- Left Side: Culture, Benefits, Growth, Values -->
+            <div class="col-lg-6" id="careers-left-col">
+              <h6 class="text-uppercase text-warning fw-bold mb-3">Careers at Virgin Energy</h6>
+              <h2 class="display-6 mb-4">Empowering Talent to Drive the Solar Future</h2>
+              <p class="text-muted">At Virgin Energy, we are engineering a sustainable world. Our teams build high-value clean energy systems, manage giant utility solar parks, and manufacture robust structural components. We offer a fast-paced environment for builders, innovators, and thinkers.</p>
+              
+              <!-- Company Culture -->
+              <div class="mb-4">
+                <h4 class="h5 display-font text-dark"><i class="bi bi-people-fill text-warning me-2"></i> High-Performance Culture</h4>
+                <p class="text-muted small">We value engineering discipline, precision execution, and individual ownership. We give our teams the freedom and support to deliver outstanding results.</p>
+              </div>
+
+              <!-- Employee Benefits -->
+              <div class="mb-4">
+                <h4 class="h5 display-font text-dark"><i class="bi bi-heart-pulse-fill text-warning me-2"></i> Premium Benefits</h4>
+                <p class="text-muted small">Competitive compensation packages, premium health coverage, performance bonuses, paid volunteer leave for green initiatives, and retirement planning.</p>
+              </div>
+
+              <!-- Growth Opportunities -->
+              <div class="mb-4">
+                <h4 class="h5 display-font text-dark"><i class="bi bi-trophy-fill text-warning me-2"></i> Professional Growth</h4>
+                <p class="text-muted small">Access to continuous training programs, industry certifications (IEEE, ISO, OSHA), mentoring from solar pioneers, and fast-track career advancement.</p>
+              </div>
+            </div>
+
+            <!-- Right Side: Bootstrap Job Cards -->
+            <div class="col-lg-6" id="careers-right-col">
+              <h4 class="display-font fs-4 mb-4" id="open-positions-heading">Open Positions</h4>
+              <div class="d-flex flex-column gap-3" id="careers-jobs-list">
+                <!-- Job Card 1 -->
+                <div class="job-card" id="job-1">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="mb-0 text-dark">Senior Site Engineer</h5>
+                    <span class="badge bg-warning text-dark">Full-Time</span>
+                  </div>
+                  <p class="text-muted small mb-3">Coordinate on-site operations, civil excavations, mounting assembly, and string routing for utility solar projects.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="text-muted small"><i class="bi bi-briefcase me-1"></i> 5+ Years Exp • <i class="bi bi-geo-alt me-1"></i> Rajasthan, India</span>
+                    <button class="btn btn-sm btn-primary-custom apply-btn-trigger" data-job="Senior Site Engineer">Apply Now</button>
+                  </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="job-card" id="job-2">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="mb-0 text-dark">Solar Design Engineer</h5>
+                    <span class="badge bg-warning text-dark">Full-Time</span>
+                  </div>
+                  <p class="text-muted small mb-3">Plan layout schematics, electrical line diagrams, shading analysis, and system losses calculations using HelioScope and AutoCAD.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="text-muted small"><i class="bi bi-briefcase me-1"></i> 3+ Years Exp • <i class="bi bi-geo-alt me-1"></i> California, USA</span>
+                    <button class="btn btn-sm btn-primary-custom apply-btn-trigger" data-job="Solar Design Engineer">Apply Now</button>
+                  </div>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="job-card" id="job-3">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="mb-0 text-dark">Project Manager (Utility Scale)</h5>
+                    <span class="badge bg-warning text-dark">Full-Time</span>
+                  </div>
+                  <p class="text-muted small mb-3">Manage full project schedules, subcontractor budgets, materials logistics, and grid interconnect approvals.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="text-muted small"><i class="bi bi-briefcase me-1"></i> 8+ Years Exp • <i class="bi bi-geo-alt me-1"></i> Bavaria, Germany</span>
+                    <button class="btn btn-sm btn-primary-custom apply-btn-trigger" data-job="Project Manager">Apply Now</button>
+                  </div>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="job-card" id="job-4">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <h5 class="mb-0 text-dark">Purchase & Sourcing Executive</h5>
+                    <span class="badge bg-warning text-dark">Full-Time</span>
+                  </div>
+                  <p class="text-muted small mb-3">Source raw materials, manage vendor relationships, negotiate contracts for solar cells, steel, and cables globally.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="text-muted small"><i class="bi bi-briefcase me-1"></i> 4+ Years Exp • <i class="bi bi-geo-alt me-1"></i> Headquarters Office</span>
+                    <button class="btn btn-sm btn-primary-custom apply-btn-trigger" data-job="Purchase Executive">Apply Now</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- 10. CONTACT VIEW -->
+      <section id="view-contact" class="app-view d-none">
+        <!-- Contact Header -->
+        <div class="bg-industrial-dark py-5 mb-5" id="contact-hero">
+          <div class="container text-center py-3">
+            <h1 class="text-white display-4 mb-2">Contact Us</h1>
+            <p class="text-white-50 lead mb-0">Get in touch with our commercial engineers and project planners.</p>
+          </div>
+        </div>
+
+        <div class="container my-5">
+          <!-- Section One: Company Information Cards -->
+          <div class="row g-4 mb-5" id="contact-info-cards">
+            <!-- Card 1 -->
+            <div class="col-md-4" id="info-card-hq">
+              <div class="corporate-card bg-light h-100 border-start border-warning border-4 text-center py-4">
+                <div class="text-warning fs-2 mb-2"><i class="bi bi-geo-alt"></i></div>
+                <h4 class="h5 mb-2">Corporate Headquarters</h4>
+                <p class="text-muted small mb-0">100 Solar Technology Boulevard,<br>Industrial Zone 4,<br>Palo Alto, CA 94301, USA</p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4" id="info-card-comms">
+              <div class="corporate-card bg-light h-100 border-start border-warning border-4 text-center py-4">
+                <div class="text-warning fs-2 mb-2"><i class="bi bi-telephone"></i></div>
+                <h4 class="h5 mb-2">Communications Desk</h4>
+                <p class="text-muted small mb-1"><strong>Phone:</strong> +1 (650) 555-7657</p>
+                <p class="text-muted small mb-1"><strong>Sales Email:</strong> sales@virginenergy.com</p>
+                <p class="text-muted small mb-0"><strong>General Info:</strong> info@virginenergy.com</p>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4" id="info-card-hours">
+              <div class="corporate-card bg-light h-100 border-start border-warning border-4 text-center py-4">
+                <div class="text-warning fs-2 mb-2"><i class="bi bi-clock"></i></div>
+                <h4 class="h5 mb-2">Operational Hours</h4>
+                <p class="text-muted small mb-1"><strong>Monday – Friday:</strong> 8:00 AM – 6:00 PM PST</p>
+                <p class="text-muted small mb-1"><strong>Support Desk (Clients):</strong> 24 Hours / 7 Days</p>
+                <p class="text-muted small mb-0"><strong>Warehouse Pickups:</strong> 9:00 AM – 4:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section Two: Map and Form -->
+          <div class="row g-5" id="contact-map-form-section">
+            <!-- Left: Google Map placeholder -->
+            <div class="col-lg-6" id="map-column">
+              <div class="rounded overflow-hidden shadow-sm border h-100 min-h-400">
+                <!-- Embedded google map of Palo Alto industrial tech area -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.407738985651!2d-122.1432136241384!3d37.42747357207436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d3168!2d-122.1432136!3d37.4274735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fbc8d8e03e5f7%3A0xb35fc183b06cf7f!2sPalo%20Alto%20Research%20Center!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0; min-height: 400px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" id="gmaps-iframe"></iframe>
+              </div>
+            </div>
+
+            <!-- Right: Bootstrap Contact Form -->
+            <div class="col-lg-6" id="form-column">
+              <div class="corporate-card bg-white accent-border-top">
+                <h3 class="display-font fs-4 mb-4 pb-2 border-bottom">Send Us a Secure Message</h3>
+                <form id="contact-form" novalidate>
+                  <div class="row g-3" id="contact-form-inputs">
+                    <div class="col-md-6">
+                      <label for="contact-name" class="form-label small fw-semibold">Full Name *</label>
+                      <input type="text" class="form-control" id="contact-name" placeholder="John Doe" required>
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="contact-email" class="form-label small fw-semibold">Work Email *</label>
+                      <input type="email" class="form-control" id="contact-email" placeholder="john@company.com" required>
+                      <div class="invalid-feedback">Please enter a valid business email.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="contact-phone" class="form-label small fw-semibold">Phone Number *</label>
+                      <input type="tel" class="form-control" id="contact-phone" placeholder="+1 (555) 000-0000" required>
+                      <div class="invalid-feedback">Please enter your phone number.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="contact-company" class="form-label small fw-semibold">Company Name</label>
+                      <input type="text" class="form-control" id="contact-company" placeholder="Industrial Corp Ltd">
+                    </div>
+                    <div class="col-12">
+                      <label for="contact-subject" class="form-label small fw-semibold">Subject *</label>
+                      <select class="form-select" id="contact-subject" required>
+                        <option value="" selected disabled>Select subject...</option>
+                        <option value="epc">Commercial & Industrial EPC</option>
+                        <option value="utility">Utility Project Sourcing</option>
+                        <option value="products">Product Catalog Inquiry</option>
+                        <option value="om">Operations & Maintenance Contract</option>
+                        <option value="other">General Corporate Inquiry</option>
+                      </select>
+                      <div class="invalid-feedback">Please select an inquiry subject.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="contact-message" class="form-label small fw-semibold">Detailed Message *</label>
+                      <textarea class="form-control" id="contact-message" rows="5" placeholder="Specify your site size, active energy loads, or module quantity required..." required></textarea>
+                      <div class="invalid-feedback">Please write your message details.</div>
+                    </div>
+                    
+                    <!-- Alert Success Banner -->
+                    <div class="col-12 d-none" id="contact-success-banner">
+                      <div class="alert alert-success d-flex align-items-center gap-2 mb-0" role="alert">
+                        <i class="bi bi-check-circle-fill fs-5"></i>
+                        <div>
+                          <strong>Message Received!</strong> Our senior commercial engineer has been assigned. Ticket: <code class="text-success" id="contact-ticket-no">VE-9842</code>.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 mt-4">
+                      <button type="submit" class="btn btn-primary-custom w-100 py-3" id="contact-submit-btn">Submit Request</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER SECTION (Four columns) -->
+    <footer id="app-footer" class="bg-industrial-dark pt-5">
+      <div class="container py-4">
+        <div class="row g-4" id="footer-links-grid">
+          <!-- Column 1: About Company -->
+          <div class="col-lg-4 col-md-6" id="footer-col-about">
+            <h5 class="footer-title">About Virgin Energy</h5>
+            <p class="text-white-50 small mb-4">Virgin Energy is a premium global manufacturer and turnkey Solar EPC firm. We design, source, and construct megawatt-scale solar parks and industrial rooftop arrays that provide maximum financial return over 25+ years.</p>
+            <div class="d-flex gap-3 text-white-50" id="footer-contact-items">
+              <i class="bi bi-shield-fill-check text-warning fs-3"></i>
+              <div>
+                <span class="d-block small text-white fw-semibold">Global Quality Guarantee</span>
+                <span class="small text-white-50">Fully compliant with IEEE & IEC standards.</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Column 2: Quick Links -->
+          <div class="col-lg-2 col-md-6 col-6" id="footer-col-links">
+            <h5 class="footer-title">Company Info</h5>
+            <div class="d-flex flex-column" id="footer-company-links">
+              <a href="#about" class="footer-link">Corporate Profile</a>
+              <a href="#portfolio" class="footer-link">Project Portfolio</a>
+              <a href="#investor" class="footer-link">Investor Center</a>
+              <a href="#careers" class="footer-link">Work With Us</a>
+              <a href="#compliance" class="footer-link">Certifications</a>
+              <a href="#contact" class="footer-link">Send Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Column 3: Services -->
+          <div class="col-lg-3 col-md-6 col-6" id="footer-col-services">
+            <h5 class="footer-title">Solar Solutions</h5>
+            <div class="d-flex flex-column" id="footer-services-links">
+              <a href="#services?section=residential" class="footer-link">Residential Rooftops</a>
+              <a href="#services?section=commercial" class="footer-link">C&I Factory Solar</a>
+              <a href="#services?section=utility" class="footer-link">Utility Scale Parks</a>
+              <a href="#services?section=structures" class="footer-link">Galvanized Mounts</a>
+              <a href="#om" class="footer-link">Preventive O&M</a>
+              <a href="#products" class="footer-link">Solar Modules & Inverters</a>
+            </div>
+          </div>
+          
+          <!-- Column 4: Contact Information -->
+          <div class="col-lg-3 col-md-6" id="footer-col-contact">
+            <h5 class="footer-title">Contact Support</h5>
+            <p class="text-white-50 small mb-2"><i class="bi bi-geo-alt-fill text-warning me-2"></i> 100 Solar Blvd, Industrial Zone 4, Palo Alto, CA</p>
+            <p class="text-white-50 small mb-2"><i class="bi bi-telephone-fill text-warning me-2"></i> +1 (650) 555-7657</p>
+            <p class="text-white-50 small mb-4"><i class="bi bi-envelope-fill text-warning me-2"></i> info@virginenergy.com</p>
+            
+            <div class="input-group input-group-sm mb-3" id="newsletter-form">
+              <input type="email" class="form-control bg-dark border-secondary text-white" placeholder="Corporate email" aria-label="Email" id="newsletter-email">
+              <button class="btn btn-warning text-dark" type="button" id="newsletter-btn"><i class="bi bi-send"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Bottom Footer -->
+      <div class="bottom-footer py-4" id="app-bottom-footer">
+        <div class="container">
+          <div class="row align-items-center g-3">
+            <div class="col-md-6 text-center text-md-start" id="copyright-col">
+              <p class="mb-0">&copy; 2026 Virgin Energy Inc. All Rights Reserved. Palo Alto Headquarters.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end" id="legal-links-col">
+              <div class="d-flex gap-3 justify-content-center justify-content-md-end mb-2 mb-md-0 flex-wrap">
+                <a href="#compliance" class="text-white-50 text-decoration-none hover-white">Certifications & Standards</a>
+                <span>•</span>
+                <a href="#compliance" class="text-white-50 text-decoration-none hover-white">Safety Protocol</a>
+                <span>•</span>
+                <a href="#compliance" class="text-white-50 text-decoration-none hover-white">Environmental Compliance</a>
+              </div>
+              <div class="d-flex gap-3 justify-content-center justify-content-md-end mt-2 fs-5" id="social-icons-footer">
+                <a href="#" class="text-white-50 hover-white" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="text-white-50 hover-white" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="text-white-50 hover-white" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-white-50 hover-white" aria-label="Globe"><i class="bi bi-globe"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- DIALOGS & OVERLAYS -->
+
+    <!-- Search Modal Overlay -->
+    <div class="search-overlay" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+      <div class="container max-w-2xl text-center">
+        <button class="btn text-white fs-3 position-absolute top-0 end-0 m-4 p-2 bg-transparent border-0" id="search-close-btn" aria-label="Close Search">
+          <i class="bi bi-x-lg"></i>
+        </button>
+        <h2 class="text-white display- font mb-4" id="search-modal-title">Search Virgin Energy Portal</h2>
+        <div class="input-group input-group-lg shadow-lg mb-3">
+          <input type="text" class="form-control" placeholder="Search products, solar projects, certifications..." id="search-input-field" autofocus>
+          <button class="btn btn-warning text-dark px-4" type="button" id="search-submit-btn"><i class="bi bi-search"></i></button>
+        </div>
+        <p class="text-white-50 small mb-0">Popular queries: "TOPCon Bifacial Panels", "SCADA Integration", "ISO Certificate 9001", "Rajasthan project"</p>
+        <div class="mt-4 text-start text-light bg-dark p-3 rounded d-none" id="search-results-box" style="max-height: 250px; overflow-y: auto;">
+          <!-- Results populated by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Career Job Apply Modal -->
+    <div class="modal fade" id="applyModal" tabindex="-1" aria-labelledby="applyModalTitle" aria-hidden="true" role="dialog">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-top border-warning border-4">
+          <div class="modal-header">
+            <h5 class="modal-title display-font fw-bold" id="applyModalTitle">Apply for Job Position</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" id="apply-modal-close"></button>
+          </div>
+          <form id="apply-job-form">
+            <div class="modal-body">
+              <div class="mb-3" id="target-job-display-box">
+                <label class="form-label small text-muted">Selected Position</label>
+                <input type="text" class="form-control bg-light fw-semibold" id="applied-job-name" readonly>
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="apply-first-name" class="form-label small fw-semibold">First Name *</label>
+                  <input type="text" class="form-control" id="apply-first-name" placeholder="John" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="apply-last-name" class="form-label small fw-semibold">Last Name *</label>
+                  <input type="text" class="form-control" id="apply-last-name" placeholder="Doe" required>
+                </div>
+                <div class="col-12">
+                  <label for="apply-email" class="form-label small fw-semibold">Email Address *</label>
+                  <input type="email" class="form-control" id="apply-email" placeholder="john.doe@gmail.com" required>
+                </div>
+                <div class="col-12">
+                  <label for="apply-portfolio" class="form-label small fw-semibold">LinkedIn or Portfolio URL</label>
+                  <input type="url" class="form-control" id="apply-portfolio" placeholder="https://linkedin.com/in/username">
+                </div>
+                <div class="col-12">
+                  <label for="apply-resume" class="form-label small fw-semibold">Upload CV/Resume *</label>
+                  <input type="file" class="form-control" id="apply-resume" accept=".pdf,.doc,.docx" required>
+                  <div class="form-text text-muted small">Only PDF or DOC files. Max size 5MB.</div>
+                </div>
+                <div class="col-12">
+                  <label for="apply-cover-letter" class="form-label small fw-semibold">Cover Note / Introduce Yourself *</label>
+                  <textarea class="form-control" id="apply-cover-letter" rows="3" placeholder="Explain your solar experience in 2-3 sentences..." required></textarea>
+                </div>
+              </div>
+              
+              <!-- Success inside Modal -->
+              <div class="alert alert-success d-none mt-3 d-flex align-items-center gap-2" role="alert" id="apply-success-box">
+                <i class="bi bi-check-circle-fill fs-5"></i>
+                <div>
+                  <strong>Application Sent!</strong> Ticket code: <code class="text-success" id="apply-code">HR-234</code>.
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+              <button type="submit" class="btn btn-primary-custom" id="apply-form-submit-btn">Submit Application</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle CDN (Includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Main Client Script -->
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
